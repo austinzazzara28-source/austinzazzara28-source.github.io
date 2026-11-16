@@ -7,7 +7,30 @@ let PY = 300;
 let tearX = 200;
 let tearY = 200;
 
+function drawTarget (x, y) {
+   fill ("pink")
+  circle (300, 100, 100)
+ 
+  fill ("black")
+  
+  circle (325, 100, 40)
+  rect (290, 125, 20, 20, 0, 0, 100, 100)
+  fill ("white")
+  circle (330, 95, 20)
+  rect (290, 125, 20, 5)
 
+
+    if (tearX >= 240 && tearX <= 350 && tearY <= 150 && tearY >= 50){
+    line (285, 100, 260, 90,)
+    line (260, 100, 285, 100,)
+    line (260, 110, 285, 100,)
+  }else {
+    fill ("black")
+  circle (275, 100, 40)
+    fill ("white")
+  circle (280, 95, 20)}
+  
+}
 function setup() {
   createCanvas(400, 400);
 }
@@ -54,16 +77,7 @@ function draw() {
 
 // enemy
 
-  fill ("pink")
-  circle (300, 100, 100)
- 
-  fill ("black")
-  
-  circle (325, 100, 40)
-  rect (290, 125, 20, 20, 0, 0, 100, 100)
-  fill ("white")
-  circle (330, 95, 20)
-  rect (290, 125, 20, 5)
+  drawTarget (300, 100)
   
  // actual code
   
@@ -102,15 +116,7 @@ function draw() {
 text ("I'm a target!", 250, 170)
   text ("👍🏻", 350, 110)
 
-  if (tearX >= 240 && tearX <= 350 && tearY <= 150 && tearY >= 50){
-    line (285, 100, 260, 90,)
-    line (260, 100, 285, 100,)
-    line (260, 110, 285, 100,)
-  }else {
-    fill ("black")
-  circle (275, 100, 40)
-    fill ("white")
-  circle (280, 95, 20)}
+ 
 
 
 
