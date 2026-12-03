@@ -1,0 +1,32 @@
+body {
+  background: darkgray;
+}
+p {
+  color: black;
+  font-family: cursive
+}
+h1 {
+  font-weight: bold;
+  color: lightpink;
+  font-family: cursive;
+  text-shadow: 2px 2px black;
+}
+h2 {
+  color: crimson;
+}
+h3 {
+  color: maroon;
+}
+img {
+  width: 500px;
+  border: 50px;
+  border-color: antiquewhite;
+}
+ul {
+  color: firebrick;
+  font-family: cursive
+}
+ol {
+  color: firebrick;
+  font-family: cursive;
+}
