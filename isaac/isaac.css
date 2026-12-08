@@ -3,7 +3,8 @@ body {
 }
 p {
   color: black;
-  font-family: cursive
+  font-family: cursive;
+  border-width: 100px;
 }
 h1 {
   font-weight: bold;
@@ -29,4 +30,20 @@ ul {
 ol {
   color: firebrick;
   font-family: cursive;
+}
+.fan{
+  display: flex;
+  justify-content: end;
+}
+.fancredit {
+  display: flex;
+  justify-content: end;
+}
+.Kirby {
+  display: flex;
+  justify-content: end;
+}
+.credit {
+  display: flex;
+  justify-content: end;
 }
